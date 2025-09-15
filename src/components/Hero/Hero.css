@@ -1,0 +1,22 @@
+@keyframes morph {
+  0% {
+    border-radius: 40% 60% 60% 40% / 40% 40% 60% 60%;
+  }
+  25% {
+    border-radius: 50% 40% 70% 20% / 70% 40% 50% 20%;
+  }
+  50% {
+    border-radius: 50% 50% 30% 60% / 40% 30% 70% 60%;
+  }
+  75% {
+    border-radius: 30% 60% 50% 40% / 60% 60% 30% 30%;
+  }
+  100% {
+    border-radius: 40% 60% 60% 40% / 40% 40% 60% 60%;
+  }
+}
+
+.animate-morph {
+  animation: morph 8s ease-in-out infinite;
+  -webkit-animation: morph 8s ease-in-out infinite;
+}
